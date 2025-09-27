@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/143.0" version="28.2.5">
+  <diagram name="Страница — 1" id="N_DskXrcT1-Z1Cy4HZBp">
+    <mxGraphModel dx="1356" dy="771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Qt69ML2sgj76cQPYV0BG-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Qt69ML2sgj76cQPYV0BG-1" target="Qt69ML2sgj76cQPYV0BG-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qt69ML2sgj76cQPYV0BG-6" value="&lt;div&gt;Оплата счета&lt;/div&gt;&lt;div&gt;шифрование&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="Qt69ML2sgj76cQPYV0BG-5" vertex="1" connectable="0">
+          <mxGeometry x="-0.2333" y="-2" relative="1" as="geometry">
+            <mxPoint x="14" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Qt69ML2sgj76cQPYV0BG-1" value="Пациент" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="306" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vCc6cjPtynBA5qyEMimo-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Qt69ML2sgj76cQPYV0BG-2" target="vCc6cjPtynBA5qyEMimo-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vCc6cjPtynBA5qyEMimo-8" value="&lt;div&gt;Данные об оплате&lt;/div&gt;шифрование" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="vCc6cjPtynBA5qyEMimo-6">
+          <mxGeometry x="0.0476" y="-4" relative="1" as="geometry">
+            <mxPoint x="-4" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Qt69ML2sgj76cQPYV0BG-2" value="&lt;div&gt;Платежный шлюз&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="580" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vCc6cjPtynBA5qyEMimo-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Qt69ML2sgj76cQPYV0BG-3" target="Qt69ML2sgj76cQPYV0BG-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Qt69ML2sgj76cQPYV0BG-3" value="Бухгалтер" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Qt69ML2sgj76cQPYV0BG-9" value="БД 1С" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="1" vertex="1">
+          <mxGeometry x="1057" y="30" width="90" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vCc6cjPtynBA5qyEMimo-3" value="&lt;div&gt;Выставление счета&lt;/div&gt;&lt;div&gt;шифрование&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="229" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="vCc6cjPtynBA5qyEMimo-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="vCc6cjPtynBA5qyEMimo-5" target="Qt69ML2sgj76cQPYV0BG-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vCc6cjPtynBA5qyEMimo-9" value="&lt;div&gt;Сохранение&lt;/div&gt;&lt;div&gt;данных оплаты&lt;/div&gt;&lt;div&gt;шифрование&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="vCc6cjPtynBA5qyEMimo-7">
+          <mxGeometry x="-0.0631" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vCc6cjPtynBA5qyEMimo-5" value="API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="826" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
